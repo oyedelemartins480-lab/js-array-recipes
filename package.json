@@ -1,0 +1,1 @@
+{ "name": "js-array-recipes", "private": true, "type": "module", "scripts": { "test": "node --test" }, "license": "MIT" }
